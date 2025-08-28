@@ -31,7 +31,33 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.local
+.env.production
 .env*.local
 
 # typescript
 *.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Build
+build/
+.expo-shared/
+
+# Temporary files
+tmp/
+temp/
